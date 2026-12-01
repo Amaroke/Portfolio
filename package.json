@@ -16,7 +16,7 @@
     "@iconify-json/devicon": "^1.2.85",
     "@iconify-json/lucide": "^1.2.161",
     "@iconify-json/simple-icons": "^1.2.104",
-    "i18next": "^26.5.11",
+    "i18next": "^27.2.10",
     "i18next-browser-languagedetector": "^8.3.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
