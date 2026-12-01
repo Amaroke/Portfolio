@@ -20,7 +20,7 @@
     "i18next-browser-languagedetector": "^8.3.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "react-i18next": "^17.1.9",
+    "react-i18next": "^18.0.3",
     "unplugin-icons": "^24.0.0"
   },
   "devDependencies": {
