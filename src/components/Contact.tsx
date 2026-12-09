@@ -2,16 +2,8 @@ import { useForm, ValidationError } from "@formspree/react";
 import { useTranslation } from "react-i18next";
 import LinkedInIcon from "~icons/simple-icons/linkedin";
 import GitHubIcon from "~icons/simple-icons/github";
-import MailIcon from "~icons/lucide/mail";
-
-const EMAIL = "70974789+Amaroke@users.noreply.github.com";
 
 const socials = [
-  {
-    href: `mailto:${EMAIL}`,
-    label: EMAIL,
-    Icon: MailIcon,
-  },
   {
     href: "https://www.linkedin.com/in/hugo-mathieu-steinbach/",
     label: "LinkedIn",
@@ -48,7 +40,7 @@ export default function Contact() {
               <li key={href}>
                 <a
                   href={href}
-                  target={href.startsWith("mailto:") ? undefined : "_blank"}
+                  target="_blank"
                   rel="noreferrer"
                   className="inline-flex items-center gap-3 text-slate-300 hover:text-orange-400 transition-colors duration-200"
                 >
