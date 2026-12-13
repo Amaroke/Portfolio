@@ -37,7 +37,7 @@ export default function Hero() {
           </div>
 
           <a
-            href="#projects"
+            href="#skills"
             className="group animate-fade-up inline-flex items-center gap-3 px-6 py-3 rounded-full border border-orange-400/60 bg-space text-white font-medium font-display hover:border-orange-400 hover:bg-orange-400 hover:text-space transition-colors duration-200"
             style={{ animationDelay: "0.35s" }}
           >

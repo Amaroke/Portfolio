@@ -7,10 +7,10 @@
   },
   "hero": {
     "tagline": "Analyst developer at ITS4U",
-    "job": "On assignment for a Luxembourg bank, I develop in Java and Spring Boot.",
+    "job": "I build Java and Spring Boot applications for a Luxembourg bank, from requirements analysis to production.",
     "finance": "Passionate about finance, I spend my free time writing an educational site that makes it accessible to everyone.",
     "agentic": "I also practise agentic development. I design, set the direction and review, while AI agents write a good part of the code. It has led to a media server shared with my friends and community tools that help players optimize their progress.",
-    "cta": "See my projects"
+    "cta": "Explore"
   },
   "skills": {
     "title": "Skills",

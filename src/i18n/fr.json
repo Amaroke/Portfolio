@@ -7,10 +7,10 @@
   },
   "hero": {
     "tagline": "Analyste développeur chez ITS4U",
-    "job": "En mission pour une banque luxembourgeoise, je développe en Java et Spring Boot.",
+    "job": "Je développe des applications Java et Spring Boot pour une banque luxembourgeoise, de l'analyse du besoin à la mise en production.",
     "finance": "Passionné de finance, j'écris sur mon temps libre un site éducatif pour la rendre accessible à tous.",
     "agentic": "Je pratique aussi le développement agentique. Je conçois, je cadre et je relis, des agents IA écrivent une bonne partie du code. J'en ai tiré un serveur multimédia partagé avec mes amis et des outils communautaires pour optimiser sa progression dans les jeux.",
-    "cta": "Voir mes projets"
+    "cta": "Découvrir"
   },
   "skills": {
     "title": "Compétences",
