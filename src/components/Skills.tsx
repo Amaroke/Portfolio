@@ -20,7 +20,6 @@ import VSCodeIcon from "~icons/devicon/vscode?raw";
 import PostmanIcon from "~icons/devicon/postman?raw";
 import DockerIcon from "~icons/devicon/docker?raw";
 import CucumberIcon from "~icons/simple-icons/cucumber?raw";
-import NextIcon from "~icons/simple-icons/nextdotjs?raw";
 import OpenShiftIcon from "~icons/simple-icons/redhatopenshift?raw";
 import BrunoIcon from "~icons/simple-icons/bruno?raw";
 import GitHubIcon from "~icons/simple-icons/github?raw";
@@ -60,7 +59,6 @@ const workSkills: Skill[] = [
 const personalSkills: Skill[] = [
   { name: "TypeScript", icon: svg(TypeScriptIcon), favorite: true },
   { name: "React", icon: svg(ReactIcon), favorite: true },
-  { name: "Next.js", icon: svg(NextIcon, "#FFFFFF") },
   { name: "Tailwind", icon: svg(TailwindIcon), favorite: true },
   { name: "Claude Code", icon: svg(ClaudeIcon, "#D97757"), favorite: true },
   { name: "Docker", icon: svg(DockerIcon) },

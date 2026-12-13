@@ -6,11 +6,10 @@
     "language": "Passer en français"
   },
   "hero": {
-    "tagline": "Analyst developer at ITS4U",
-    "job": "On assignment for a Luxembourg bank, I develop in Java and Spring Boot.",
-    "finance": "Passionate about finance, I spend my free time writing an educational site that makes it accessible to everyone.",
-    "agentic": "I also practise agentic development. I design, set the direction and review, while AI agents write a good part of the code. It has led to a media server shared with my friends and community tools that help players optimize their progress.",
-    "cta": "See my projects"
+    "tagline": "Java analyst developer at ITS4U",
+    "job": "A developer since 2023, I work on Java and Spring Boot applications for a Luxembourg bank. I am involved in their whole life cycle, from analysing requirements with the business to production releases and support.",
+    "personal": "In my free time, I write an educational site about finance. I also take a close interest in agentic development, which I use to build my own tools and applications.",
+    "cta": "Explore"
   },
   "skills": {
     "title": "Skills",
@@ -31,7 +30,7 @@
         "description": "My passion for finance, explained step by step to beginners. I write about banking, stocks, ETFs, bonds and crypto, with calculators and simulators. In French."
       },
       "esBdd": {
-        "description": "A talk on Behaviour-Driven Development, with a Java and Cucumber demo where Claude Code skills lead from the user story to tested code. In French."
+        "description": "A talk on Behaviour-Driven Development that I gave to my colleagues, with a Java and Cucumber demo where Claude Code skills lead from the user story to tested code. In French."
       },
       "charadle": {
         "description": "Web game where you guess an anime character from their picture. A daily challenge with seven tiers and unlimited free play."
