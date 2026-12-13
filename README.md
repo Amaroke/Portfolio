@@ -19,7 +19,7 @@ Coded from scratch with [Claude Code](https://claude.ai/code) as a modernized re
 - **Fontsource** - self-hosted Inter and Space Grotesk
 - **Formspree** - contact form backend
 - **GitHub Actions** - CI/CD auto-deploy to GitHub Pages
-- **Dependabot** - monthly dependency updates, auto-merged when CI passes
+- **Dependabot** - monthly dependency updates, with auto-merge for minor and patch versions
 
 ## Getting started
 
