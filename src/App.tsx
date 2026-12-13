@@ -8,7 +8,7 @@ import Footer from "./components/Footer";
 
 export default function App() {
   return (
-    <div className="bg-space text-white font-sans min-h-screen">
+    <div className="relative bg-space text-white font-sans min-h-screen">
       <Starfield />
       <NavBar />
       <main className="relative">

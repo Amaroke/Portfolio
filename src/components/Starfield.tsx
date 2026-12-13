@@ -1,73 +1,121 @@
+import { useEffect, useRef, useState } from "react";
+
 interface Star {
-  x: number;
-  y: number;
+  x: string;
+  y: string;
   radius: number;
   opacity: number;
   color: string;
-  twinkle?: { duration: number; delay: number };
+}
+
+interface TwinklingStar extends Star {
+  duration: number;
+  delay: number;
+}
+
+interface Sky {
+  still: Star[];
+  twinkling: TwinklingStar[];
 }
 
 const AREA_PER_STAR = 4200;
-const BAND_SHARE = 0.45;
-const BAND_WIDTH = 0.1;
-const TWINKLE_SHARE = 0.08;
+const AREA_PER_TWINKLING_STAR = 130000;
+const TRAIL_SHARE = 0.45;
+const TRAIL_WIDTH = 0.22;
+const TRAIL_PERIOD = 2600;
 const COLORS = ["#ffffff", "#ffffff", "#ffffff", "#cfdcff", "#ffe3c7"];
 
 const spread = () => (Math.random() + Math.random() + Math.random()) / 1.5 - 1;
 
-function createStars(): Star[] {
-  const count = Math.round(
-    (window.innerWidth * window.innerHeight) / AREA_PER_STAR,
-  );
-  const bandStart = 0.1 + Math.random() * 0.8;
-  const bandEnd = 1 - bandStart;
+function createSky(width: number, height: number): Sky {
+  const phase = Math.random() * Math.PI * 2;
+  const area = width * height;
 
-  return Array.from({ length: count }, () => {
-    const x = Math.random();
-    const inBand = Math.random() < BAND_SHARE;
-    const bandY = bandStart + (bandEnd - bandStart) * x;
-    const y = inBand ? bandY + spread() * BAND_WIDTH * 2 : Math.random();
+  const createStar = (): Star => {
+    const y = Math.random();
+    const trail =
+      0.5 + 0.35 * Math.sin((y * height * Math.PI * 2) / TRAIL_PERIOD + phase);
+    const x =
+      Math.random() < TRAIL_SHARE
+        ? trail + spread() * TRAIL_WIDTH
+        : Math.random();
     const magnitude = Math.random() ** 5;
 
     return {
-      x: x * 100,
-      y: y * 100,
+      x: `${x * 100}%`,
+      y: `${y * 100}%`,
       radius: 0.4 + magnitude * 1.1,
       opacity: 0.2 + Math.random() * 0.25 + magnitude * 0.45,
       color: COLORS[Math.floor(Math.random() * COLORS.length)] as string,
-      twinkle:
-        Math.random() < TWINKLE_SHARE
-          ? { duration: 4 + Math.random() * 6, delay: -Math.random() * 10 }
-          : undefined,
     };
-  });
+  };
+
+  return {
+    still: Array.from({ length: Math.round(area / AREA_PER_STAR) }, createStar),
+    twinkling: Array.from(
+      { length: Math.round(area / AREA_PER_TWINKLING_STAR) },
+      () => ({
+        ...createStar(),
+        radius: 0.8 + Math.random() * 0.6,
+        opacity: 0.5 + Math.random() * 0.4,
+        duration: 4 + Math.random() * 6,
+        delay: -Math.random() * 10,
+      }),
+    ),
+  };
 }
 
-const stars = createStars();
-
 export default function Starfield() {
+  const ref = useRef<HTMLDivElement>(null);
+  const [sky, setSky] = useState<Sky>();
+
+  useEffect(() => {
+    const element = ref.current;
+    if (!element) return;
+    const observer = new ResizeObserver(() => {
+      setSky(
+        (current) =>
+          current ?? createSky(element.clientWidth, element.clientHeight),
+      );
+    });
+    observer.observe(element);
+    return () => observer.disconnect();
+  }, []);
+
   return (
-    <svg
-      className="fixed inset-x-0 top-0 w-full h-lvh pointer-events-none"
+    <div
+      ref={ref}
+      className="absolute inset-0 overflow-hidden pointer-events-none"
       aria-hidden="true"
     >
-      {stars.map(({ x, y, radius, opacity, color, twinkle }, i) => (
-        <g key={i} opacity={opacity}>
+      <svg className="absolute inset-0 w-full h-full">
+        {sky?.still.map(({ x, y, radius, opacity, color }, i) => (
           <circle
-            cx={`${x}%`}
-            cy={`${y}%`}
+            key={i}
+            cx={x}
+            cy={y}
             r={radius}
             fill={color}
-            className={twinkle && "twinkle"}
-            style={
-              twinkle && {
-                animationDuration: `${twinkle.duration}s`,
-                animationDelay: `${twinkle.delay}s`,
-              }
-            }
+            opacity={opacity}
           />
-        </g>
-      ))}
-    </svg>
+        ))}
+      </svg>
+      {sky?.twinkling.map(
+        ({ x, y, radius, opacity, color, duration, delay }, i) => (
+          <span key={i} className="absolute" style={{ left: x, top: y, opacity }}>
+            <span
+              className="twinkle block rounded-full"
+              style={{
+                width: radius * 2,
+                height: radius * 2,
+                backgroundColor: color,
+                animationDuration: `${duration}s`,
+                animationDelay: `${delay}s`,
+              }}
+            />
+          </span>
+        ),
+      )}
+    </div>
   );
 }
