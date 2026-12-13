@@ -13,8 +13,8 @@ export default function NavBar() {
   }, []);
 
   const links = [
-    { href: "#skills", label: t("navbar.skills") },
     { href: "#projects", label: t("navbar.projects") },
+    { href: "#skills", label: t("navbar.skills") },
     { href: "#connect", label: t("navbar.contact") },
   ];
 

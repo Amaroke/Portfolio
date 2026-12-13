@@ -1,7 +1,7 @@
 import { useTranslation } from "react-i18next";
 import ArrowDownIcon from "~icons/lucide/arrow-down";
 
-const passions = ["finance", "games", "ai"];
+const paragraphs = ["job", "finance", "agentic"];
 
 export default function Hero() {
   const { t } = useTranslation("global");
@@ -37,26 +37,12 @@ export default function Hero() {
           </p>
 
           <div
-            className="animate-fade-up text-slate-300 text-base md:text-lg leading-relaxed mb-10 max-w-xl"
+            className="animate-fade-up text-slate-300 text-base md:text-lg leading-relaxed mb-10 max-w-xl flex flex-col gap-4"
             style={{ animationDelay: "0.25s" }}
           >
-            <p className="mb-4 whitespace-pre-line">{t("hero.presentation")}</p>
-            <ul className="flex flex-col gap-2">
-              {passions.map((key) => (
-                <li key={key} className="flex gap-3">
-                  <span className="text-orange-400" aria-hidden="true">
-                    ›
-                  </span>
-                  <span>
-                    <strong className="text-white font-semibold">
-                      {t(`hero.passions.${key}.label`)}
-                    </strong>
-                    {t("hero.separator")}
-                    {t(`hero.passions.${key}.text`)}
-                  </span>
-                </li>
-              ))}
-            </ul>
+            {paragraphs.map((key) => (
+              <p key={key}>{t(`hero.${key}`)}</p>
+            ))}
           </div>
 
           <a

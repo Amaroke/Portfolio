@@ -11,8 +11,8 @@ export default function App() {
       <NavBar />
       <main>
         <Landing />
-        <Skills />
         <Projects />
+        <Skills />
         <Contact />
       </main>
       <Footer />
