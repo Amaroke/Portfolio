@@ -40,47 +40,38 @@ const svg = (raw: string, color = "currentColor") =>
   )}`;
 const pub = (file: string) => `${import.meta.env.BASE_URL}icons/${file}`;
 
-function shuffle<T>(arr: T[]): T[] {
-  const a = [...arr];
-  for (let i = a.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [a[i], a[j]] = [a[j] as T, a[i] as T];
-  }
-  return a;
-}
-
 const workSkills: Skill[] = [
   { name: "Java", icon: svg(JavaIcon), favorite: true },
   { name: "Spring Boot", icon: svg(SpringIcon), favorite: true },
   { name: "Maven", icon: svg(MavenIcon) },
   { name: "Oracle", icon: svg(OracleIcon) },
   { name: "OpenShift", icon: svg(OpenShiftIcon, "#EE0000") },
+  { name: "GitLab", icon: svg(GitLabIcon) },
   { name: "XLDeploy", icon: pub("xldeploy.png") },
   { name: "XLRelease", icon: pub("xlrelease.png") },
   { name: "Git", icon: svg(GitIcon) },
-  { name: "GitLab", icon: svg(GitLabIcon) },
   { name: "IntelliJ", icon: svg(IntelliJIcon), favorite: true },
+  { name: "DBeaver", icon: pub("dbeaver.svg") },
+  { name: "Bruno", icon: svg(BrunoIcon, "#F4AA41") },
   { name: "Jira", icon: svg(JiraIcon) },
   { name: "Confluence", icon: svg(ConfluenceIcon) },
-  { name: "Bruno", icon: svg(BrunoIcon, "#F4AA41") },
-  { name: "DBeaver", icon: pub("dbeaver.svg") },
 ];
 
 const personalSkills: Skill[] = [
-  { name: "JavaScript", icon: svg(JavaScriptIcon) },
   { name: "TypeScript", icon: svg(TypeScriptIcon), favorite: true },
   { name: "React", icon: svg(ReactIcon), favorite: true },
   { name: "Next.js", icon: svg(NextIcon, "#FFFFFF") },
   { name: "Tailwind", icon: svg(TailwindIcon), favorite: true },
-  { name: "HTML / CSS", icon: svg(HtmlIcon) },
+  { name: "Claude Code", icon: svg(ClaudeIcon, "#D97757"), favorite: true },
+  { name: "Docker", icon: svg(DockerIcon) },
   { name: "Vite", icon: svg(ViteIcon), favorite: true },
   { name: "Node.js", icon: svg(NodeIcon) },
-  { name: "VS Code", icon: svg(VSCodeIcon), favorite: true },
-  { name: "GitHub", icon: svg(GitHubIcon, "#FFFFFF") },
-  { name: "Postman", icon: svg(PostmanIcon) },
-  { name: "Docker", icon: svg(DockerIcon) },
+  { name: "JavaScript", icon: svg(JavaScriptIcon) },
+  { name: "HTML / CSS", icon: svg(HtmlIcon) },
   { name: "Cucumber", icon: svg(CucumberIcon, "#23D96C") },
-  { name: "Claude Code", icon: svg(ClaudeIcon, "#D97757"), favorite: true },
+  { name: "Postman", icon: svg(PostmanIcon) },
+  { name: "GitHub", icon: svg(GitHubIcon, "#FFFFFF") },
+  { name: "VS Code", icon: svg(VSCodeIcon), favorite: true },
 ];
 
 function SkillItem({
@@ -175,9 +166,6 @@ function SkillGroup({
   );
 }
 
-const shuffledWork = shuffle(workSkills);
-const shuffledPersonal = shuffle(personalSkills);
-
 export default function Skills() {
   const { t } = useTranslation("global");
 
@@ -196,10 +184,10 @@ export default function Skills() {
         </p>
 
         <div className="flex flex-col gap-8">
-          <SkillGroup title={t("skills.work")} skills={shuffledWork} />
+          <SkillGroup title={t("skills.work")} skills={workSkills} />
           <SkillGroup
             title={t("skills.personal")}
-            skills={shuffledPersonal}
+            skills={personalSkills}
             reverse
           />
         </div>
