@@ -34,7 +34,7 @@
         "description": "A talk on Behaviour-Driven Development, with a Java and Cucumber demo where Claude Code skills lead from the user story to tested code. In French."
       },
       "charadle": {
-        "description": "Guess the anime character from their picture. A daily challenge with seven tiers and unlimited free play."
+        "description": "Web game where you guess an anime character from their picture. A daily challenge with seven tiers and unlimited free play."
       },
       "glUpgradePlanner": {
         "description": "Community tool to optimize how you play Galaxy Life. It tracks your progress, shows you what to upgrade next and reminds you of the free rewards."
