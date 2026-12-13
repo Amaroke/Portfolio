@@ -1,7 +1,7 @@
 import { useTranslation } from "react-i18next";
 import ArrowDownIcon from "~icons/lucide/arrow-down";
 
-const paragraphs = ["job", "finance", "agentic"];
+const paragraphs = ["job", "quality", "personal"];
 
 export default function Hero() {
   const { t } = useTranslation("global");

@@ -6,10 +6,10 @@
     "language": "Switch to English"
   },
   "hero": {
-    "tagline": "Analyste développeur chez ITS4U",
-    "job": "Je développe des applications Java et Spring Boot pour une banque luxembourgeoise, de l'analyse du besoin à la mise en production.",
-    "finance": "Passionné de finance, j'écris sur mon temps libre un site éducatif pour la rendre accessible à tous.",
-    "agentic": "Je pratique aussi le développement agentique. Je conçois, je cadre et je relis, des agents IA écrivent une bonne partie du code. J'en ai tiré un serveur multimédia partagé avec mes amis et des outils communautaires pour optimiser sa progression dans les jeux.",
+    "tagline": "Analyste développeur Java chez ITS4U",
+    "job": "Développeur depuis 2023, je travaille sur des applications Java et Spring Boot pour une banque luxembourgeoise. J'interviens sur tout leur cycle de vie, de l'analyse du besoin avec le métier à la mise en production et au support.",
+    "quality": "Je participe aux revues de code et j'écris des tests automatisés, pour livrer des applications fiables et faciles à faire évoluer.",
+    "personal": "Sur mon temps libre, j'écris un site éducatif sur la finance. Je m'intéresse aussi de près au développement agentique, avec lequel je crée mes propres outils et applications.",
     "cta": "Découvrir"
   },
   "skills": {
@@ -31,7 +31,7 @@
         "description": "Ma passion pour la finance, expliquée pas à pas aux débutants. J'y écris des contenus sur la banque, les actions, les ETF, les obligations et les cryptomonnaies, avec des calculateurs et des simulateurs."
       },
       "esBdd": {
-        "description": "Présentation sur le Behaviour-Driven Development, avec une démo Java et Cucumber où des skills Claude Code mènent de la user story au code testé."
+        "description": "Présentation sur le Behaviour-Driven Development que j'ai donnée à mes collègues, avec une démo Java et Cucumber où des skills Claude Code mènent de la user story au code testé."
       },
       "charadle": {
         "description": "Jeu web où il faut deviner un personnage d'anime à partir de son image. Un défi quotidien en sept paliers et un mode libre illimité."
