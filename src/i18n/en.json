@@ -9,7 +9,7 @@
     "tagline": "Analyst developer at ITS4U",
     "job": "On assignment for a Luxembourg bank, I develop in Java and Spring Boot.",
     "finance": "Passionate about finance, I spend my free time writing an educational site that makes it accessible to everyone.",
-    "agentic": "I also practise agentic development: I design, set the direction and review, while AI agents write a good part of the code. It has led to a media server shared with my friends and community tools that help players optimize their progress.",
+    "agentic": "I also practise agentic development. I design, set the direction and review, while AI agents write a good part of the code. It has led to a media server shared with my friends and community tools that help players optimize their progress.",
     "cta": "See my projects"
   },
   "skills": {
@@ -25,7 +25,7 @@
     "code": "Code",
     "items": {
       "jellynas": {
-        "description": "Self-hosted media server shared with my friends: around thirty Docker services, single sign-on, monitoring, backups and continuous deployment from git. The custom tools are written in Rust, and the setup guide can be followed by a person or an AI agent."
+        "description": "Self-hosted media server shared with my friends. It brings together around thirty Docker services, with single sign-on, monitoring, backups and continuous deployment from git. The custom tools are written in Rust, and the setup guide can be followed by a person or an AI agent."
       },
       "amarokeInsights": {
         "description": "My passion for finance, explained step by step to beginners. I write about banking, stocks, ETFs, bonds and crypto, with calculators and simulators. In French."
@@ -34,20 +34,19 @@
         "description": "A talk on Behaviour-Driven Development, with a Java and Cucumber demo where Claude Code skills lead from the user story to tested code. In French."
       },
       "charadle": {
-        "description": "Guess the anime character from their picture. A daily challenge with seven tiers and unlimited free play."
+        "description": "Web game where you guess an anime character from their picture. A daily challenge with seven tiers and unlimited free play."
       },
       "glUpgradePlanner": {
-        "description": "Community tool to optimize how you play Galaxy Life: it tracks your progress, shows you what to upgrade next and reminds you of the free rewards."
+        "description": "Community tool to optimize how you play Galaxy Life. It tracks your progress, shows you what to upgrade next and reminds you of the free rewards."
       },
       "milkLinks": {
-        "description": "The useful links of the Milky Way Idle community, gathered on one page: extensions, guides and tools."
+        "description": "The extensions, guides and tools of the Milky Way Idle community, gathered on a single page."
       }
     },
     "slides": "Slides",
     "publication": {
       "title": "Publication",
-      "description": "Co-written during my master's degree with Éric Astier, Hugo Iopeti, Jean Lieber and Ludovic Yvoz. A system that predicts the right settings to clean up images of old texts.",
-      "license": "PDF from HAL, licensed under CC BY 4.0"
+      "description": "Co-written during my master's degree with Éric Astier, Hugo Iopeti, Jean Lieber and Ludovic Yvoz. A system that predicts the right settings to clean up images of old texts."
     }
   },
   "contact": {
@@ -60,7 +59,6 @@
     "sending": "Sending…"
   },
   "footer": {
-    "copyright": "© {{year}} Hugo Mathieu Steinbach",
-    "source": "Source code"
+    "copyright": "© {{year}} Hugo Mathieu Steinbach"
   }
 }
