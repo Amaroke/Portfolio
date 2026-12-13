@@ -27,7 +27,7 @@ import ClaudeIcon from "~icons/simple-icons/claude?raw";
 
 type Skill = {
   name: string;
-  icon?: string;
+  icon: string;
   favorite?: boolean;
 };
 
@@ -72,94 +72,29 @@ const personalSkills: Skill[] = [
   { name: "VS Code", icon: svg(VSCodeIcon), favorite: true },
 ];
 
-function SkillItem({
-  name,
-  icon,
-  favorite = false,
-  compact = false,
-  duplicate = false,
-}: Skill & { compact?: boolean; duplicate?: boolean }) {
+function SkillGroup({ title, skills }: { title: string; skills: Skill[] }) {
   return (
-    <li
-      aria-hidden={duplicate || undefined}
-      className={`flex flex-col items-center group ${
-        compact ? "gap-2" : "shrink-0 gap-3 mx-6"
-      }`}
-    >
-      <div className="relative">
-        <div
-          className={`flex items-center justify-center rounded-xl border border-white/10 bg-white/5 group-hover:border-orange-500/40 group-hover:bg-orange-500/10 group-hover:scale-110 transition-all duration-300 ${
-            compact ? "w-12 h-12 p-2" : "w-16 h-16 p-3"
-          }`}
-        >
-          {icon ? (
-            <img
-              src={icon}
-              alt=""
-              className="w-full h-full object-contain opacity-80 group-hover:opacity-100 transition-opacity duration-300"
-              loading="lazy"
-            />
-          ) : (
-            <span
-              className={`text-white/70 font-bold font-display ${
-                compact ? "text-[8px]" : "text-[10px]"
-              }`}
-              aria-hidden="true"
-            >
-              {name.slice(0, 3).toUpperCase()}
-            </span>
-          )}
-        </div>
-        {favorite && (
-          <HeartIcon
-            className={`absolute -top-1 -right-1 text-orange-400 fill-orange-400 ${
-              compact ? "w-3 h-3" : "w-3.5 h-3.5"
-            }`}
-            aria-hidden="true"
-          />
-        )}
-      </div>
-      <span
-        className={`text-slate-400 font-medium group-hover:text-orange-400 transition-colors duration-300 text-center whitespace-nowrap ${
-          compact ? "text-[9px]" : "text-xs"
-        }`}
-      >
-        {name}
-      </span>
-    </li>
-  );
-}
-
-function SkillGroup({
-  title,
-  skills,
-  reverse = false,
-}: {
-  title: string;
-  skills: Skill[];
-  reverse?: boolean;
-}) {
-  return (
-    <div>
-      <h3 className="text-slate-400 text-xs font-display tracking-widest uppercase mb-4">
+    <div className="rounded-xl border border-white/10 bg-space-card p-6">
+      <h3 className="text-white text-lg font-bold font-display mb-5">
         {title}
       </h3>
-
-      <div className="md:hidden rounded-2xl border border-white/10 bg-space-card p-4">
-        <ul className="grid grid-cols-4 gap-y-4 gap-x-2">
-          {skills.map((skill) => (
-            <SkillItem key={skill.name} {...skill} compact />
-          ))}
-        </ul>
-      </div>
-
-      <div className="hidden md:block overflow-hidden rounded-2xl border border-white/10 bg-space-card py-6">
-        <ul className={reverse ? "skill-marquee-reverse" : "skill-marquee"}>
-          {[...skills, ...skills].map((skill, i) => (
-            <SkillItem key={i} {...skill} duplicate={i >= skills.length} />
-          ))}
-        </ul>
-      </div>
+      <ul className="flex flex-wrap gap-2.5">
+        {skills.map(({ name, icon, favorite }) => (
+          <li
+            key={name}
+            className="inline-flex items-center gap-2.5 px-3 py-2 rounded-lg border border-white/10 bg-white/5 text-sm text-slate-300"
+          >
+            <img src={icon} alt="" className="w-5 h-5 object-contain" />
+            {name}
+            {favorite && (
+              <HeartIcon
+                className="w-3 h-3 text-orange-400"
+                aria-hidden="true"
+              />
+            )}
+          </li>
+        ))}
+      </ul>
     </div>
   );
 }
@@ -175,19 +110,15 @@ export default function Skills() {
         </h2>
         <p className="flex items-center gap-2 text-slate-400 text-sm mb-12">
           <HeartIcon
-            className="w-3.5 h-3.5 text-orange-400 fill-orange-400"
+            className="w-3.5 h-3.5 text-orange-400"
             aria-hidden="true"
           />
           {t("skills.favorites")}
         </p>
 
-        <div className="flex flex-col gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           <SkillGroup title={t("skills.work")} skills={workSkills} />
-          <SkillGroup
-            title={t("skills.personal")}
-            skills={personalSkills}
-            reverse
-          />
+          <SkillGroup title={t("skills.personal")} skills={personalSkills} />
         </div>
       </div>
     </section>
