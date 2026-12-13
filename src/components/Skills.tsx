@@ -156,7 +156,7 @@ function SkillGroup({
         {title}
       </h3>
 
-      <div className="md:hidden rounded-2xl border border-white/8 bg-white/3 p-4">
+      <div className="md:hidden rounded-2xl border border-white/10 bg-space-card p-4">
         <ul className="grid grid-cols-4 gap-y-4 gap-x-2">
           {skills.map((skill) => (
             <SkillItem key={skill.name} {...skill} compact />
@@ -164,7 +164,7 @@ function SkillGroup({
         </ul>
       </div>
 
-      <div className="hidden md:block overflow-hidden rounded-2xl border border-white/8 bg-white/3 py-6">
+      <div className="hidden md:block overflow-hidden rounded-2xl border border-white/10 bg-space-card py-6">
         <ul className={reverse ? "skill-marquee-reverse" : "skill-marquee"}>
           {[...skills, ...skills].map((skill, i) => (
             <SkillItem key={i} {...skill} duplicate={i >= skills.length} />
@@ -182,7 +182,7 @@ export default function Skills() {
   const { t } = useTranslation("global");
 
   return (
-    <section id="skills" className="section-animate py-16 md:py-24 bg-space">
+    <section id="skills" className="section-animate py-16 md:py-24">
       <div className="max-w-6xl mx-auto px-6">
         <h2 className="text-3xl md:text-4xl font-bold font-display text-white mb-3">
           {t("skills.title")}

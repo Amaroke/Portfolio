@@ -6,8 +6,8 @@
   "start_url": "/Portfolio/",
   "scope": "/Portfolio/",
   "display": "standalone",
-  "background_color": "#050510",
-  "theme_color": "#050510",
+  "background_color": "#020204",
+  "theme_color": "#020204",
   "icons": [
     {
       "src": "/Portfolio/favicon.svg",

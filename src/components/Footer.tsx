@@ -4,7 +4,7 @@ export default function Footer() {
   const { t } = useTranslation("global");
 
   return (
-    <footer className="bg-[#030308] border-t border-white/5 py-8">
+    <footer className="relative border-t border-white/10 py-8">
       <div className="max-w-6xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-400">
         <p>{t("footer.copyright", { year: new Date().getFullYear() })}</p>
         <a

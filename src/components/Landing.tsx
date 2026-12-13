@@ -9,18 +9,9 @@ export default function Hero() {
   return (
     <section
       id="home"
-      className="relative min-h-[92vh] flex items-center overflow-hidden bg-space"
+      className="min-h-[92vh] flex items-center"
     >
-      <div
-        className="absolute inset-0 overflow-hidden pointer-events-none"
-        aria-hidden="true"
-      >
-        <div className="stars" />
-        <div className="stars2" />
-        <div className="stars3" />
-      </div>
-
-      <div className="relative z-10 max-w-6xl mx-auto px-6 grid grid-cols-1 md:grid-cols-[1fr_auto] gap-12 items-center pt-28 pb-16 md:py-16 w-full">
+      <div className="max-w-6xl mx-auto px-6 grid grid-cols-1 md:grid-cols-[1fr_auto] gap-12 items-center pt-28 pb-16 md:py-16 w-full">
         <div className="max-w-3xl">
           <h1
             className="animate-fade-up text-4xl sm:text-5xl md:text-6xl font-bold font-display text-white leading-tight mb-4"

@@ -211,7 +211,7 @@ export default function Projects() {
   return (
     <section
       id="projects"
-      className="section-animate py-16 md:py-24 bg-space-light"
+      className="section-animate py-16 md:py-24"
     >
       <div className="max-w-6xl mx-auto px-6">
         <h2 className="text-3xl md:text-4xl font-bold font-display text-white mb-3">

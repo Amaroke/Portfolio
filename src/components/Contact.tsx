@@ -21,11 +21,11 @@ export default function Contact() {
   const [state, handleSubmit] = useForm(import.meta.env.VITE_FORMSPREE_ID);
 
   const inputClass =
-    "w-full bg-white/5 border border-white/10 rounded-lg px-4 py-3 text-white placeholder-slate-500 focus:outline-none focus:border-orange-500/60 transition-colors duration-200 text-sm";
+    "w-full bg-space-card border border-white/10 rounded-lg px-4 py-3 text-white placeholder-slate-500 focus:outline-none focus:border-orange-500/60 transition-colors duration-200 text-sm";
   const labelClass = "block text-sm text-slate-300 mb-2";
 
   return (
-    <section id="connect" className="section-animate py-16 md:py-24 bg-space">
+    <section id="connect" className="section-animate py-16 md:py-24">
       <div className="max-w-6xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-16">
         <div>
           <h2 className="text-3xl md:text-4xl font-bold font-display text-white mb-4">
