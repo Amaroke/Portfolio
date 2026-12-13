@@ -28,16 +28,16 @@
         "description": "Self-hosted media server shared with my friends: around thirty Docker services, single sign-on, monitoring, backups and continuous deployment from git. The custom tools are written in Rust, and the setup guide can be followed by a person or an AI agent."
       },
       "amarokeInsights": {
-        "description": "My passion for finance, explained step by step to beginners. I write about banking, stocks, ETFs, bonds and crypto, with calculators to practise. In French."
+        "description": "My passion for finance, explained step by step to beginners. I write about banking, stocks, ETFs, bonds and crypto, with calculators and simulators. In French."
       },
-      "glUpgradePlanner": {
-        "description": "For Galaxy Life players: see at a glance what to upgrade next on each colony, and never forget the free rewards again."
+      "esBdd": {
+        "description": "A talk on Behaviour-Driven Development, with a Java and Cucumber demo where Claude Code skills lead from the user story to tested code. In French."
       },
       "charadle": {
         "description": "Guess the anime character from their picture. A daily challenge with seven tiers and unlimited free play."
       },
-      "esBdd": {
-        "description": "A talk on Behaviour-Driven Development, with a Java and Cucumber demo where Claude Code skills lead from the user story to tested code. In French."
+      "glUpgradePlanner": {
+        "description": "Community tool to optimize your progress in Galaxy Life: it tracks your colonies, shows you what to upgrade next and reminds you of the free rewards."
       },
       "milkLinks": {
         "description": "The useful links of the Milky Way Idle community, gathered on one page: extensions, guides and tools."

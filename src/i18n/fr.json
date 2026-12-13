@@ -28,16 +28,16 @@
         "description": "Serveur multimédia auto-hébergé et partagé avec mes amis : une trentaine de services Docker, connexion unique, supervision, sauvegardes et déploiement continu depuis git. Les outils maison sont en Rust, et le guide d'installation peut être suivi par un humain comme par un agent IA."
       },
       "amarokeInsights": {
-        "description": "Ma passion pour la finance, expliquée pas à pas aux débutants. J'y écris des contenus sur la banque, les actions, les ETF, les obligations et les cryptomonnaies, avec des calculateurs pour s'exercer."
+        "description": "Ma passion pour la finance, expliquée pas à pas aux débutants. J'y écris des contenus sur la banque, les actions, les ETF, les obligations et les cryptomonnaies, avec des calculateurs et des simulateurs."
       },
-      "glUpgradePlanner": {
-        "description": "Pour les joueurs de Galaxy Life : savoir en un coup d'œil quoi améliorer ensuite sur chaque colonie, et ne plus oublier les récompenses gratuites."
+      "esBdd": {
+        "description": "Présentation sur le Behaviour-Driven Development, avec une démo Java et Cucumber où des skills Claude Code mènent de la user story au code testé."
       },
       "charadle": {
         "description": "Devine le personnage d'anime à partir de son image. Un défi quotidien en sept paliers et un mode libre illimité."
       },
-      "esBdd": {
-        "description": "Présentation sur le Behaviour-Driven Development, avec une démo Java et Cucumber où des skills Claude Code mènent de la user story au code testé."
+      "glUpgradePlanner": {
+        "description": "Outil communautaire pour optimiser ta progression dans Galaxy Life : il suit tes colonies, te montre quoi améliorer ensuite et te rappelle les récompenses gratuites."
       },
       "milkLinks": {
         "description": "Les liens utiles de la communauté Milky Way Idle, réunis sur une page : extensions, guides et outils."

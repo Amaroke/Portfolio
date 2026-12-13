@@ -42,12 +42,12 @@ const featured: Project[] = [
 
 const others: Project[] = [
   {
-    key: "glUpgradePlanner",
-    name: "GL Upgrade Planner",
-    stack: ["TypeScript", "React", "Vite", "Tailwind"],
+    key: "esBdd",
+    name: "ES-BDD",
+    stack: ["Java", "Cucumber", "Slidev", "Claude Code"],
     links: [
-      { kind: "code", href: "https://github.com/Amaroke/GL-Upgrade-Planner" },
-      { kind: "demo", href: "https://amaroke.github.io/GL-Upgrade-Planner/" },
+      { kind: "slides", href: "https://github.com/Amaroke/ES-BDD" },
+      { kind: "code", href: "https://github.com/Amaroke/ES-BDD-demo" },
     ],
   },
   {
@@ -60,12 +60,12 @@ const others: Project[] = [
     ],
   },
   {
-    key: "esBdd",
-    name: "ES-BDD",
-    stack: ["Java", "Cucumber", "Slidev", "Claude Code"],
+    key: "glUpgradePlanner",
+    name: "GL Upgrade Planner",
+    stack: ["TypeScript", "React", "Vite", "Tailwind"],
     links: [
-      { kind: "slides", href: "https://github.com/Amaroke/ES-BDD" },
-      { kind: "code", href: "https://github.com/Amaroke/ES-BDD-demo" },
+      { kind: "code", href: "https://github.com/Amaroke/GL-Upgrade-Planner" },
+      { kind: "demo", href: "https://amaroke.github.io/GL-Upgrade-Planner/" },
     ],
   },
   {

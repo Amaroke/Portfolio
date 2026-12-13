@@ -25,7 +25,7 @@ export default function Contact() {
   const labelClass = "block text-sm text-slate-300 mb-2";
 
   return (
-    <section id="connect" className="section-animate py-16 md:py-24 bg-space-light">
+    <section id="connect" className="section-animate py-16 md:py-24 bg-space">
       <div className="max-w-6xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-16">
         <div>
           <h2 className="text-3xl md:text-4xl font-bold font-display text-white mb-4">
