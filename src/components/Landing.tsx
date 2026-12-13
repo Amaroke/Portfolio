@@ -14,7 +14,7 @@ export default function Hero() {
       <div className="max-w-6xl mx-auto px-6 grid grid-cols-1 md:grid-cols-[1fr_auto] gap-12 items-center pt-28 pb-16 md:py-16 w-full">
         <div className="max-w-3xl">
           <h1
-            className="animate-fade-up text-4xl sm:text-5xl md:text-6xl font-bold font-display text-white leading-tight mb-4"
+            className="animate-fade-up text-3xl min-[360px]:text-4xl sm:text-5xl md:text-6xl font-bold font-display text-white leading-tight mb-4"
             style={{ animationDelay: "0.05s" }}
           >
             Hugo Mathieu&nbsp;Steinbach
@@ -38,7 +38,7 @@ export default function Hero() {
 
           <a
             href="#projects"
-            className="animate-fade-up inline-flex items-center gap-2 px-6 py-3 bg-orange-500 text-white font-semibold rounded-lg hover:bg-orange-400 transition-colors duration-200 font-display"
+            className="animate-fade-up inline-flex items-center gap-2 px-6 py-3 bg-orange-500 text-space font-semibold rounded-lg hover:bg-orange-400 transition-colors duration-200 font-display"
             style={{ animationDelay: "0.35s" }}
           >
             {t("hero.cta")}
@@ -48,8 +48,11 @@ export default function Hero() {
 
         <div className="hidden md:block">
           <img
-            src={`${import.meta.env.BASE_URL}profile.png`}
+            src={`${import.meta.env.BASE_URL}profile.webp`}
             alt=""
+            width={576}
+            height={576}
+            fetchPriority="high"
             className="w-72 h-72 rounded-full object-cover border border-white/10"
           />
         </div>

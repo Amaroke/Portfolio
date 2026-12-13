@@ -50,7 +50,7 @@ export default function NavBar() {
 
           <button
             onClick={() => i18n.changeLanguage(isEnglish ? "fr" : "en")}
-            aria-label={t("navbar.language")}
+            aria-label={`FR / EN, ${t("navbar.language")}`}
             className="text-white/50 hover:text-orange-400 transition-colors duration-200 text-sm font-semibold font-display"
           >
             <span className={isEnglish ? "" : "text-white"}>FR</span>

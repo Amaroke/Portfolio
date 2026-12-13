@@ -21,7 +21,7 @@ export default function Contact() {
   const [state, handleSubmit] = useForm(import.meta.env.VITE_FORMSPREE_ID);
 
   const inputClass =
-    "w-full bg-space-card border border-white/10 rounded-lg px-4 py-3 text-white placeholder-slate-500 focus:outline-none focus:border-orange-500/60 transition-colors duration-200 text-sm";
+    "w-full bg-space-card border border-white/40 rounded-lg px-4 py-3 text-white placeholder-slate-500 focus:outline-none focus:border-orange-500/60 transition-colors duration-200 text-sm";
   const labelClass = "block text-sm text-slate-300 mb-2";
 
   return (
@@ -93,7 +93,7 @@ export default function Contact() {
           <button
             type="submit"
             disabled={state.submitting || state.succeeded}
-            className="w-full py-3 bg-orange-500 text-white font-semibold rounded-lg hover:bg-orange-400 transition-colors duration-200 font-display disabled:opacity-50 disabled:cursor-not-allowed"
+            className="w-full py-3 bg-orange-500 text-space font-semibold rounded-lg hover:bg-orange-400 transition-colors duration-200 font-display disabled:opacity-50 disabled:cursor-not-allowed"
           >
             {state.succeeded
               ? t("contact.sent")

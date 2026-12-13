@@ -153,6 +153,7 @@ function ProjectCard({ project }: { project: Project }) {
                 href={href}
                 target="_blank"
                 rel="noreferrer"
+                aria-label={`${t(`projects.${kind}`)} ${project.name}`}
                 className={`inline-flex items-center gap-2 transition-colors duration-200 ${linkStyles[kind]}`}
               >
                 <Icon className="w-4 h-4" aria-hidden="true" />
