@@ -18,6 +18,9 @@ import ViteIcon from "~icons/devicon/vitejs?raw";
 import NodeIcon from "~icons/devicon/nodejs?raw";
 import VSCodeIcon from "~icons/devicon/vscode?raw";
 import PostmanIcon from "~icons/devicon/postman?raw";
+import DockerIcon from "~icons/devicon/docker?raw";
+import CucumberIcon from "~icons/simple-icons/cucumber?raw";
+import NextIcon from "~icons/simple-icons/nextdotjs?raw";
 import OpenShiftIcon from "~icons/simple-icons/redhatopenshift?raw";
 import BrunoIcon from "~icons/simple-icons/bruno?raw";
 import GitHubIcon from "~icons/simple-icons/github?raw";
@@ -67,6 +70,7 @@ const personalSkills: Skill[] = [
   { name: "JavaScript", icon: svg(JavaScriptIcon) },
   { name: "TypeScript", icon: svg(TypeScriptIcon), favorite: true },
   { name: "React", icon: svg(ReactIcon), favorite: true },
+  { name: "Next.js", icon: svg(NextIcon, "#FFFFFF") },
   { name: "Tailwind", icon: svg(TailwindIcon), favorite: true },
   { name: "HTML / CSS", icon: svg(HtmlIcon) },
   { name: "Vite", icon: svg(ViteIcon), favorite: true },
@@ -74,6 +78,8 @@ const personalSkills: Skill[] = [
   { name: "VS Code", icon: svg(VSCodeIcon), favorite: true },
   { name: "GitHub", icon: svg(GitHubIcon, "#FFFFFF") },
   { name: "Postman", icon: svg(PostmanIcon) },
+  { name: "Docker", icon: svg(DockerIcon) },
+  { name: "Cucumber", icon: svg(CucumberIcon, "#23D96C") },
   { name: "Claude Code", icon: svg(ClaudeIcon, "#D97757"), favorite: true },
 ];
 
@@ -150,7 +156,7 @@ function SkillGroup({
         {title}
       </h3>
 
-      <div className="md:hidden rounded-2xl border border-white/8 bg-white/3 p-4">
+      <div className="md:hidden rounded-2xl border border-white/10 bg-space-card p-4">
         <ul className="grid grid-cols-4 gap-y-4 gap-x-2">
           {skills.map((skill) => (
             <SkillItem key={skill.name} {...skill} compact />
@@ -158,7 +164,7 @@ function SkillGroup({
         </ul>
       </div>
 
-      <div className="hidden md:block overflow-hidden rounded-2xl border border-white/8 bg-white/3 py-6">
+      <div className="hidden md:block overflow-hidden rounded-2xl border border-white/10 bg-space-card py-6">
         <ul className={reverse ? "skill-marquee-reverse" : "skill-marquee"}>
           {[...skills, ...skills].map((skill, i) => (
             <SkillItem key={i} {...skill} duplicate={i >= skills.length} />
@@ -176,7 +182,7 @@ export default function Skills() {
   const { t } = useTranslation("global");
 
   return (
-    <section id="skills" className="section-animate py-16 md:py-24 bg-space">
+    <section id="skills" className="section-animate py-16 md:py-24">
       <div className="max-w-6xl mx-auto px-6">
         <h2 className="text-3xl md:text-4xl font-bold font-display text-white mb-3">
           {t("skills.title")}

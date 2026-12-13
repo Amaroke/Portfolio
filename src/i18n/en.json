@@ -7,23 +7,10 @@
   },
   "hero": {
     "tagline": "Analyst developer at ITS4U",
-    "presentation": "I'm on assignment at Banque Internationale à Luxembourg, where I develop in Java and Spring Boot.\nThe rest of the time, I build projects around my passions:",
-    "cta": "See my projects",
-    "passions": {
-      "finance": {
-        "label": "Finance",
-        "text": "a site to learn finance and investing"
-      },
-      "games": {
-        "label": "Video games",
-        "text": "tools to organize your progress in video games"
-      },
-      "ai": {
-        "label": "AI",
-        "text": "Claude Code skills that organize my library of TV shows, movies and books"
-      }
-    },
-    "separator": ": "
+    "job": "On assignment for a Luxembourg bank, I develop in Java and Spring Boot.",
+    "finance": "Passionate about finance, I spend my free time writing an educational site that makes it accessible to everyone.",
+    "agentic": "I also practise agentic development: I design, set the direction and review, while AI agents write a good part of the code. It has led to a media server shared with my friends and community tools that help players optimize their progress.",
+    "cta": "See my projects"
   },
   "skills": {
     "title": "Skills",
@@ -37,21 +24,30 @@
     "demo": "Demo",
     "code": "Code",
     "items": {
-      "amarokeInsights": {
-        "description": "Personal educational website about finance: banking concepts, investing (stocks, ETFs, bonds), crypto and trading basics, with interactive calculators."
+      "jellynas": {
+        "description": "Self-hosted media server shared with my friends: around thirty Docker services, single sign-on, monitoring, backups and continuous deployment from git. The custom tools are written in Rust, and the setup guide can be followed by a person or an AI agent."
       },
-      "milkLinks": {
-        "description": "Web app gathering useful links for the game Milky Way Idle: extensions, strategy guides and community-made tools."
+      "amarokeInsights": {
+        "description": "My passion for finance, explained step by step to beginners. I write about banking, stocks, ETFs, bonds and crypto, with calculators and simulators. In French."
+      },
+      "esBdd": {
+        "description": "A talk on Behaviour-Driven Development, with a Java and Cucumber demo where Claude Code skills lead from the user story to tested code. In French."
       },
       "charadle": {
-        "description": "Wordle-inspired web game where you guess an anime character from their picture. Daily challenge with seven tiers and unlimited free play, powered by MyAnimeList data."
+        "description": "Guess the anime character from their picture. A daily challenge with seven tiers and unlimited free play."
       },
       "glUpgradePlanner": {
-        "description": "Companion for Galaxy Life players: tracks the buildings of each colony, the upgrades your Star Base level allows and ongoing constructions and research, with a reminder for the free Drops."
+        "description": "Community tool to optimize how you play Galaxy Life: it tracks your progress, shows you what to upgrade next and reminds you of the free rewards."
       },
-      "jellybrarian": {
-        "description": "Claude Code skills that name, file and complete a Jellyfin library (anime, TV shows, movies, manga, books and music) according to a single convention."
+      "milkLinks": {
+        "description": "The useful links of the Milky Way Idle community, gathered on one page: extensions, guides and tools."
       }
+    },
+    "slides": "Slides",
+    "publication": {
+      "title": "Publication",
+      "description": "Co-written during my master's degree with Éric Astier, Hugo Iopeti, Jean Lieber and Ludovic Yvoz. A system that predicts the right settings to clean up images of old texts.",
+      "license": "PDF from HAL, licensed under CC BY 4.0"
     }
   },
   "contact": {

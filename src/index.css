@@ -3,9 +3,8 @@
 @theme {
   --font-display: "Space Grotesk Variable", sans-serif;
   --font-sans: "Inter Variable", sans-serif;
-  --color-space: #050510;
-  --color-space-light: #080820;
-  --color-space-card: #0d0d1f;
+  --color-space: #020204;
+  --color-space-card: #0b0b10;
 }
 
 html {
@@ -22,66 +21,18 @@ body {
   overflow-x: hidden;
 }
 
-.stars,
-.stars2,
-.stars3 {
-  position: absolute;
-  inset: 0;
-  background-repeat: repeat;
-}
-
-.stars {
-  background-image:
-    radial-gradient(1px 1px at 20px 30px, #eee, transparent),
-    radial-gradient(1px 1px at 40px 70px, #fff, transparent),
-    radial-gradient(1px 1px at 50px 160px, #ddd, transparent),
-    radial-gradient(1px 1px at 90px 40px, #fff, transparent),
-    radial-gradient(1px 1px at 130px 80px, #fff, transparent),
-    radial-gradient(1px 1px at 160px 120px, #ddd, transparent),
-    radial-gradient(1px 1px at 15px 100px, #eee, transparent),
-    radial-gradient(1px 1px at 75px 55px, #fff, transparent),
-    radial-gradient(1px 1px at 110px 150px, #ddd, transparent),
-    radial-gradient(1px 1px at 180px 20px, #fff, transparent);
-  background-size: 200px 200px;
-  animation: animateStars 120s linear infinite;
-  opacity: 0.5;
-}
-
-.stars2 {
-  background-image:
-    radial-gradient(1.5px 1.5px at 25px 5px, #eee, transparent),
-    radial-gradient(1.5px 1.5px at 50px 25px, #fff, transparent),
-    radial-gradient(1.5px 1.5px at 125px 20px, #ddd, transparent),
-    radial-gradient(1.5px 1.5px at 50px 75px, #fff, transparent),
-    radial-gradient(1.5px 1.5px at 15px 125px, #ddd, transparent),
-    radial-gradient(1.5px 1.5px at 75px 150px, #eee, transparent),
-    radial-gradient(1.5px 1.5px at 150px 90px, #fff, transparent),
-    radial-gradient(1.5px 1.5px at 30px 170px, #ddd, transparent);
-  background-size: 250px 250px;
-  animation: animateStars 180s linear infinite;
-  opacity: 0.3;
-}
-
-.stars3 {
-  background-image:
-    radial-gradient(2px 2px at 50px 10px, #eee, transparent),
-    radial-gradient(2px 2px at 25px 75px, #fff, transparent),
-    radial-gradient(2px 2px at 100px 50px, #ddd, transparent),
-    radial-gradient(2px 2px at 75px 100px, #fff, transparent),
-    radial-gradient(2px 2px at 140px 30px, #eee, transparent);
-  background-size: 300px 300px;
-  animation: animateStars 240s linear infinite;
-  opacity: 0.15;
-}
-
-@keyframes animateStars {
+@keyframes twinkle {
   from {
-    transform: translateY(0);
+    opacity: 1;
   }
 
   to {
-    transform: translateY(-300px);
+    opacity: 0.25;
   }
+}
+
+.twinkle {
+  animation: twinkle ease-in-out infinite alternate;
 }
 
 @keyframes fade-up {
@@ -102,12 +53,10 @@ body {
 
 @keyframes section-reveal {
   from {
-    opacity: 0;
     transform: translateY(28px);
   }
 
   to {
-    opacity: 1;
     transform: translateY(0);
   }
 }
@@ -146,9 +95,7 @@ body {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .stars,
-  .stars2,
-  .stars3,
+  .twinkle,
   .animate-fade-up,
   .section-animate {
     animation: none;

@@ -1,3 +1,4 @@
+import Starfield from "./components/Starfield";
 import NavBar from "./components/NavBar";
 import Landing from "./components/Landing";
 import Skills from "./components/Skills";
@@ -7,9 +8,10 @@ import Footer from "./components/Footer";
 
 export default function App() {
   return (
-    <div className="bg-space text-white font-sans min-h-screen">
+    <div className="relative bg-space text-white font-sans min-h-screen">
+      <Starfield />
       <NavBar />
-      <main>
+      <main className="relative">
         <Landing />
         <Skills />
         <Projects />

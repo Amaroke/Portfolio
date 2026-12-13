@@ -7,23 +7,10 @@
   },
   "hero": {
     "tagline": "Analyste développeur chez ITS4U",
-    "presentation": "Je suis en mission à la Banque Internationale à Luxembourg, où je développe en Java et Spring Boot.\nLe reste du temps, je construis des projets autour de mes passions :",
-    "cta": "Voir mes projets",
-    "passions": {
-      "finance": {
-        "label": "Finance",
-        "text": "un site pour apprendre la finance et l'investissement"
-      },
-      "games": {
-        "label": "Jeux vidéo",
-        "text": "des outils pour organiser sa progression dans les jeux vidéo"
-      },
-      "ai": {
-        "label": "IA",
-        "text": "des skills Claude Code qui organisent ma bibliothèque de séries, de films et de livres"
-      }
-    },
-    "separator": " : "
+    "job": "En mission pour une banque luxembourgeoise, je développe en Java et Spring Boot.",
+    "finance": "Passionné de finance, j'écris sur mon temps libre un site éducatif pour la rendre accessible à tous.",
+    "agentic": "Je pratique aussi le développement agentique : je conçois, je cadre et je relis, des agents IA écrivent une bonne partie du code. J'en ai tiré un serveur multimédia partagé avec mes amis et des outils communautaires pour optimiser sa progression dans les jeux.",
+    "cta": "Voir mes projets"
   },
   "skills": {
     "title": "Compétences",
@@ -37,21 +24,30 @@
     "demo": "Démo",
     "code": "Code",
     "items": {
-      "amarokeInsights": {
-        "description": "Site éducatif personnel sur la finance : concepts bancaires, investissements (actions, ETF, obligations), cryptomonnaies et trading, avec des outils de calcul interactifs."
+      "jellynas": {
+        "description": "Serveur multimédia auto-hébergé et partagé avec mes amis : une trentaine de services Docker, connexion unique, supervision, sauvegardes et déploiement continu depuis git. Les outils maison sont en Rust, et le guide d'installation peut être suivi par un humain comme par un agent IA."
       },
-      "milkLinks": {
-        "description": "Application web qui centralise les liens utiles pour le jeu Milky Way Idle : extensions, guides stratégiques et outils créés par la communauté."
+      "amarokeInsights": {
+        "description": "Ma passion pour la finance, expliquée pas à pas aux débutants. J'y écris des contenus sur la banque, les actions, les ETF, les obligations et les cryptomonnaies, avec des calculateurs et des simulateurs."
+      },
+      "esBdd": {
+        "description": "Présentation sur le Behaviour-Driven Development, avec une démo Java et Cucumber où des skills Claude Code mènent de la user story au code testé."
       },
       "charadle": {
-        "description": "Jeu web inspiré de Wordle où il faut deviner un personnage d'anime à partir de son image. Défi quotidien en sept paliers et mode libre illimité, à partir des données de MyAnimeList."
+        "description": "Devine le personnage d'anime à partir de son image. Un défi quotidien en sept paliers et un mode libre illimité."
       },
       "glUpgradePlanner": {
-        "description": "Compagnon pour les joueurs de Galaxy Life : suivi des bâtiments de chaque colonie, des améliorations possibles selon le niveau de la Star Base et des constructions et recherches en cours, avec un rappel pour les Drops gratuits."
+        "description": "Outil communautaire pour optimiser ton jeu sur Galaxy Life : il suit ta progression, te montre quoi améliorer ensuite et te rappelle les récompenses gratuites."
       },
-      "jellybrarian": {
-        "description": "Skills Claude Code qui nomment, rangent et complètent une bibliothèque Jellyfin (animes, séries, films, mangas, livres et musique) selon une convention unique."
+      "milkLinks": {
+        "description": "Les liens utiles de la communauté Milky Way Idle, réunis sur une page : extensions, guides et outils."
       }
+    },
+    "slides": "Slides",
+    "publication": {
+      "title": "Publication",
+      "description": "Coécrit pendant mon master avec Éric Astier, Hugo Iopeti, Jean Lieber et Ludovic Yvoz. Un système qui prédit les réglages de nettoyage d'images de textes anciens.",
+      "license": "PDF issu de HAL, sous licence CC BY 4.0"
     }
   },
   "contact": {
