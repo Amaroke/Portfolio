@@ -46,8 +46,8 @@ const others: Project[] = [
     name: "ES-BDD",
     stack: ["Java", "Cucumber", "Slidev", "Claude Code"],
     links: [
-      { kind: "slides", href: "https://github.com/Amaroke/ES-BDD" },
       { kind: "code", href: "https://github.com/Amaroke/ES-BDD-demo" },
+      { kind: "slides", href: "https://amaroke.github.io/ES-BDD/" },
     ],
   },
   {
@@ -193,14 +193,6 @@ function Publication() {
             {label}
           </a>
         ))}
-        <a
-          href="https://creativecommons.org/licenses/by/4.0/"
-          target="_blank"
-          rel="noreferrer"
-          className="text-xs text-slate-400 hover:text-orange-400 transition-colors duration-200"
-        >
-          {t("projects.publication.license")}
-        </a>
       </div>
     </div>
   );

@@ -9,7 +9,7 @@
     "tagline": "Analyste développeur chez ITS4U",
     "job": "En mission pour une banque luxembourgeoise, je développe en Java et Spring Boot.",
     "finance": "Passionné de finance, j'écris sur mon temps libre un site éducatif pour la rendre accessible à tous.",
-    "agentic": "Je pratique aussi le développement agentique : je conçois, je cadre et je relis, des agents IA écrivent une bonne partie du code. J'en ai tiré un serveur multimédia partagé avec mes amis et des outils communautaires pour optimiser sa progression dans les jeux.",
+    "agentic": "Je pratique aussi le développement agentique. Je conçois, je cadre et je relis, des agents IA écrivent une bonne partie du code. J'en ai tiré un serveur multimédia partagé avec mes amis et des outils communautaires pour optimiser sa progression dans les jeux.",
     "cta": "Voir mes projets"
   },
   "skills": {
@@ -25,7 +25,7 @@
     "code": "Code",
     "items": {
       "jellynas": {
-        "description": "Serveur multimédia auto-hébergé et partagé avec mes amis : une trentaine de services Docker, connexion unique, supervision, sauvegardes et déploiement continu depuis git. Les outils maison sont en Rust, et le guide d'installation peut être suivi par un humain comme par un agent IA."
+        "description": "Serveur multimédia auto-hébergé et partagé avec mes amis. Il réunit une trentaine de services Docker, avec connexion unique, supervision, sauvegardes et déploiement continu depuis git. Les outils maison sont en Rust, et le guide d'installation peut être suivi par un humain comme par un agent IA."
       },
       "amarokeInsights": {
         "description": "Ma passion pour la finance, expliquée pas à pas aux débutants. J'y écris des contenus sur la banque, les actions, les ETF, les obligations et les cryptomonnaies, avec des calculateurs et des simulateurs."
@@ -37,17 +37,16 @@
         "description": "Devine le personnage d'anime à partir de son image. Un défi quotidien en sept paliers et un mode libre illimité."
       },
       "glUpgradePlanner": {
-        "description": "Outil communautaire pour optimiser ton jeu sur Galaxy Life : il suit ta progression, te montre quoi améliorer ensuite et te rappelle les récompenses gratuites."
+        "description": "Outil communautaire pour optimiser ton jeu sur Galaxy Life. Il suit ta progression, te montre quoi améliorer ensuite et te rappelle les récompenses gratuites."
       },
       "milkLinks": {
-        "description": "Les liens utiles de la communauté Milky Way Idle, réunis sur une page : extensions, guides et outils."
+        "description": "Les extensions, guides et outils de la communauté Milky Way Idle, réunis sur une seule page."
       }
     },
     "slides": "Slides",
     "publication": {
       "title": "Publication",
-      "description": "Coécrit pendant mon master avec Éric Astier, Hugo Iopeti, Jean Lieber et Ludovic Yvoz. Un système qui prédit les réglages de nettoyage d'images de textes anciens.",
-      "license": "PDF issu de HAL, sous licence CC BY 4.0"
+      "description": "Coécrit pendant mon master avec Éric Astier, Hugo Iopeti, Jean Lieber et Ludovic Yvoz. Un système qui prédit les réglages de nettoyage d'images de textes anciens."
     }
   },
   "contact": {
@@ -60,7 +59,6 @@
     "sending": "Envoi…"
   },
   "footer": {
-    "copyright": "© {{year}} Hugo Mathieu Steinbach",
-    "source": "Code source"
+    "copyright": "© {{year}} Hugo Mathieu Steinbach"
   }
 }

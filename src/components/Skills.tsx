@@ -56,7 +56,7 @@ const workSkills: Skill[] = [
   { name: "Oracle", icon: svg(OracleIcon) },
   { name: "OpenShift", icon: svg(OpenShiftIcon, "#EE0000") },
   { name: "XLDeploy", icon: pub("xldeploy.png") },
-  { name: "XLRelease" },
+  { name: "XLRelease", icon: pub("xlrelease.png") },
   { name: "Git", icon: svg(GitIcon) },
   { name: "GitLab", icon: svg(GitLabIcon) },
   { name: "IntelliJ", icon: svg(IntelliJIcon), favorite: true },
