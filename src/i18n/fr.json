@@ -8,7 +8,6 @@
   "hero": {
     "tagline": "Analyste développeur Java chez ITS4U",
     "job": "Développeur depuis 2023, je travaille sur des applications Java et Spring Boot pour une banque luxembourgeoise. J'interviens sur tout leur cycle de vie, de l'analyse du besoin avec le métier à la mise en production et au support.",
-    "quality": "Je participe aux revues de code et j'écris des tests automatisés, pour livrer des applications fiables et faciles à faire évoluer.",
     "personal": "Sur mon temps libre, j'écris un site éducatif sur la finance. Je m'intéresse aussi de près au développement agentique, avec lequel je crée mes propres outils et applications.",
     "cta": "Découvrir"
   },

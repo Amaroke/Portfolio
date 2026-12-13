@@ -8,7 +8,6 @@
   "hero": {
     "tagline": "Java analyst developer at ITS4U",
     "job": "A developer since 2023, I work on Java and Spring Boot applications for a Luxembourg bank. I am involved in their whole life cycle, from analysing requirements with the business to production releases and support.",
-    "quality": "I take part in code reviews and write automated tests, to deliver applications that are reliable and easy to evolve.",
     "personal": "In my free time, I write an educational site about finance. I also take a close interest in agentic development, which I use to build my own tools and applications.",
     "cta": "Explore"
   },
