@@ -39,6 +39,6 @@ npm run dev
 
 ## Deploy
 
-Every push to `main` triggers the GitHub Actions workflow (`.github/workflows/deploy.yml`), which lints, builds and deploys `dist/` to GitHub Pages. Pull requests are linted and built without deploying. A monthly scheduled run redeploys so that auto-merged Dependabot updates go live.
+Every push to `main` triggers the GitHub Actions workflow (`.github/workflows/deploy.yml`), which lints, builds and deploys `dist/` to GitHub Pages. Pull requests are linted and built without deploying. Auto-merged Dependabot updates are deployed by the auto-merge workflow right after the merge, and a monthly scheduled run redeploys as a fallback.
 
 The contact form needs the `VITE_FORMSPREE_ID` repository secret (see `.env.example` for local development).
